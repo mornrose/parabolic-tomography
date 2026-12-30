@@ -1,0 +1,4 @@
+dual cubic and return checked
+C Vandermonde and derivative factors checked
+D Vandermonde and derivative factors checked
+initial three-point determinant checked

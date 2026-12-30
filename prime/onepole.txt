@@ -1,0 +1,4 @@
+Both Wronskians checked
+Degrees in beta: [4, 4, 4, 4, 4, 6, 6, 6, 6]
+GCD of resultants: 139398318990962196480000
+PASS

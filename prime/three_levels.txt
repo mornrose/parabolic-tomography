@@ -1,0 +1,14 @@
+layer 1, direction multiplier 198
+layer 2 path (26,) multiplier 185
+layer 2 path (164,) multiplier 234
+layer 2 path (189,) multiplier 339
+layer 3 path (26, 9) multiplier 326
+layer 3 path (26, 80) multiplier 329
+layer 3 path (26, 290) multiplier 103
+layer 3 path (164, 104) multiplier 314
+layer 3 path (164, 277) multiplier 348
+layer 3 path (164, 377) multiplier 96
+layer 3 path (189, 19) multiplier 225
+layer 3 path (189, 149) multiplier 49
+layer 3 path (189, 211) multiplier 105
+PASS

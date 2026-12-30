@@ -1,0 +1,2 @@
+Dual pair determinant, obstruction and cofactor OK
+Transverse roots, regularity, irreducibility OK

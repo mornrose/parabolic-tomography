@@ -1,0 +1,2 @@
+Shape perturbation, all three denominators, residue and last projection passed.
+Equal spacing, input perturbation passed.

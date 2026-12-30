@@ -1,0 +1,2 @@
+Three projection rows, determinant: -36*a**3*x*(-a + 2*x)*(a + 2*x)
+Interpolation directions and all six connection factors passed.

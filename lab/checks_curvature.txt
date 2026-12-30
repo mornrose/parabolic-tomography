@@ -1,0 +1,4 @@
+Perturbed cubic interpolation passed
+Top pole of residue at x=b/2: -2/3
+Two-step coordinate for (0,1,2,4) passed
+PASS
