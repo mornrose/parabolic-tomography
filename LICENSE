@@ -1,0 +1,50 @@
+Parabolic tomography
+====================
+
+Source: https://github.com/mornrose/parabolic-tomography
+Attribution name: mornrose
+
+The terms below apply by type of material, including where a file combines
+text, code and data. They also cover the same material in snapshot v0.1.0.
+
+1. Manuscripts and documentation — CC BY 4.0 (CC-BY-4.0)
+
+   mornrose licenses the mathematical manuscripts, proof and review notes,
+   literature surveys and other original documentation under the Creative
+   Commons Attribution 4.0 International license. This covers the prose in
+   Markdown files and CITATION.cff, including explanations of computations.
+   For attribution, use the name mornrose.
+
+   Full text: LICENSES/CC-BY-4.0.txt
+   https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+2. Verification software — MIT
+
+   The MIT License applies to the Python and C++ sources, including
+   verify_snapshot.py, and to executable examples in the documentation.
+   It also covers all requirements.txt files, .gitattributes and .gitignore.
+
+   Full text and copyright notice: LICENSES/MIT.txt
+   https://opensource.org/license/mit
+
+3. Pure computational data — CC0 1.0 Universal (CC0-1.0)
+
+   mornrose dedicates the pure computational data to the public domain
+   under CC0 1.0 Universal. These include the .txt data records in lab/,
+   entropy/, flex/ and prime/ except for requirements.txt. Examples include
+   the polynomial in flex/shape60.txt and the output records used by
+   verify_snapshot.py. The same dedication applies to computed values and
+   raw tables embedded in prose or code. Explanations and programs retain
+   the terms set out above.
+
+   Full text: LICENSES/CC0-1.0.txt
+   https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+
+Scope
+-----
+
+These grants and the dedication extend only to rights held by mornrose,
+including in material created with AI assistance. They impose no conditions
+on the use of mathematical ideas, facts or other material outside the scope
+of those rights. Third-party works, software dependencies and the license
+texts themselves retain their own terms.

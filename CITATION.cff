@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  To cite the research snapshot and verification software, use the entry
+  below. For a specific argument or computation, include its file path.
+  See LICENSE for the terms that apply to each kind of material.
+type: software
+title: "Parabolic tomography"
+authors:
+  - name: "mornrose"
+version: "0.1.0"
+date-released: "2026-12-31"
+commit: "59e69b56f756b1b1cd9c82e35898ec29c3f9c952"
+repository-code: "https://github.com/mornrose/parabolic-tomography"
+url: "https://github.com/mornrose/parabolic-tomography/tree/59e69b56f756b1b1cd9c82e35898ec29c3f9c952"
+abstract: >-
+  Research manuscripts and finite checks on coherent-state probabilities
+  along three parabolas. The notes investigate degree growth and a
+  conditional obstruction to a nonzero Bargmann–Fock limit at a simple flex.

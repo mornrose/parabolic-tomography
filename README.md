@@ -2,7 +2,7 @@
 
 **Research snapshot · v0.1.0**
 
-[中文研究总览](prime/README.md) · [Main argument](prime/Tripling.md) · [Review notes](prime/Review.md) · [Reproduce the checks](#reproduce-the-checks)
+[中文研究总览](prime/README.md) · [Main argument](prime/Tripling.md) · [Review notes](prime/Review.md) · [Reproduce the checks](#reproduce-the-checks) · [Citation and reuse](#citation-and-reuse)
 
 Can the coherent-state probabilities of two distinct quantum states of rank at most two agree on three parabolas? These notes study what happens as the three heights approach one another. The manuscripts are in Chinese, with formulas in LaTeX.
 
@@ -49,8 +49,22 @@ The default command runs 15 checks. The full command includes all 22 checks, com
 
 One check follows three levels of splitting in characteristic 379. Compare [the script](prime/three_levels.py) with [the nine paths](prime/three_levels.txt). These finite tests check algebra, examples and certificates. They cannot certify the asymptotic argument or the analytic steps of the proofs.
 
+## Citation and reuse
+
+For the manuscripts and computations, we suggest the following citation. Machine-readable metadata are in [CITATION.cff](CITATION.cff).
+
+> mornrose (2026). *Parabolic tomography*. [Research snapshot v0.1.0](https://github.com/mornrose/parabolic-tomography/tree/59e69b56f756b1b1cd9c82e35898ec29c3f9c952).
+
+| Material | Terms |
+| --- | --- |
+| Mathematical manuscripts, review notes and documentation | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| Verification code, executable examples and dependency lists | [MIT](LICENSES/MIT.txt) |
+| Pure computational data, including inputs and saved results | [CC0 1.0](LICENSES/CC0-1.0.txt) |
+
+See [LICENSE](LICENSE) for the scope of each grant. When sharing manuscript text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **mornrose**, link to the source and license, and indicate any changes. Include the MIT copyright and permission notices when distributing copies or substantial portions of the code. Attribution for CC0 data is optional.
+
 ## Provenance and review
 
-The human contributor selected the research directions, posed follow-up questions and requested checks against the literature. AI assistants developed arguments, wrote the manuscripts and verification programs, and reviewed the drafts in separate sessions. Those reviews used models from the same model family. External peer review, formal verification and priority assessment remain outstanding.
+The [contribution statement](CONTRIBUTIONS.md) describes the human research direction, AI-assisted drafting and programming, and review by separate AI sessions from the same model family. External peer review, formal verification and priority assessment remain outstanding.
 
 The snapshot includes the four stages of this research and the earlier supporting proofs they cite. The mathematical notes retain their original wording, with minor whitespace cleanup. The repository adds navigation, a combined dependency list and a verification runner. For prior work and the limits of the search, see the literature notes in [prime](prime/Literature.md), [flex](flex/Literature.md), [entropy](entropy/Literature.md) and [lab](lab/Literature.md).
